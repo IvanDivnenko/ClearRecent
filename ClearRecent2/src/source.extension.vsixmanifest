@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
     <Metadata>
-        <Identity Id="ClearRecent.a058d6db-b626-4d1b-8b98-da97e2e63561" Version="1.1.1" Language="en-US" Publisher="Ron Wilson" />
-        <DisplayName>Clear Recent</DisplayName>
+        <Identity Id="ClearRecent.a058d6db-b626-4d1b-8b98-da97e2e63561" Version="2.0.0.0" Language="en-US" Publisher="Ron Wilson" />
+        <DisplayName>Clear Recent 2</DisplayName>
         <Description xml:space="preserve">Clears recent files and projects lists. Handles menu and start page. Removes all items or just those missing from file system. Adds commands and items to File menu.</Description>
         <Icon>icon.png</Icon>
     </Metadata>
     <Installation>
-        <InstallationTarget Id="Microsoft.VisualStudio.Community" Version="[14.0, 18.14]">
+        <InstallationTarget Id="Microsoft.VisualStudio.Community" Version="[18.0, 18.14]">
             <ProductArchitecture>amd64</ProductArchitecture>
         </InstallationTarget>
-        <InstallationTarget Version="[14.0, 18.14]" Id="Microsoft.VisualStudio.Pro">
+        <InstallationTarget Version="[18.0, 18.14]" Id="Microsoft.VisualStudio.Pro">
             <ProductArchitecture>amd64</ProductArchitecture>
         </InstallationTarget>
-        <InstallationTarget Version="[14.0, 18.14]" Id="Microsoft.VisualStudio.Enterprise">
+        <InstallationTarget Version="[18.0, 18.14]" Id="Microsoft.VisualStudio.Enterprise">
             <ProductArchitecture>amd64</ProductArchitecture>
         </InstallationTarget>
     </Installation>
